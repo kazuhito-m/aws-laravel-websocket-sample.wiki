@@ -29,3 +29,9 @@ host s3.ap-northeast-1.amazonaws.com
 - コンテナ内で帰ってくるIPが `52` 始まりでない
 
 という結果となれば、対策完了である。
+
+#### 参考:alpineに `host` コマンドのインストール
+
+```bash
+apk add bind-tools
+```
