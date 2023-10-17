@@ -1,0 +1,27 @@
+## やりたいこと
+
+- https://blog.adachin.me/archives/47505
+- https://qiita.com/Dai_Kentaro/items/29e66962973f67d6e8bf
+
+## 実装
+
+### 確認用コマンド
+
+```bash
+host [AWSルートユーザID].dkr.ecr.ap-northeast-1.amazonaws.com
+host api.ecr.ap-northeast-1.amazonaws.com
+host logs.ap-northeast-1.amazonaws.com
+host s3.ap-northeast-1.amazonaws.com
+```
+
+上記のコマンドを
+
+1. ローカル端末
+0. ECSのコンテナ内
+
+を実行し、
+
+- ローカルとコンテナ内で違う結果を返す
+- コンテナ内で帰ってくるIPが `52` 始まりでない
+
+という結果となれば、対策完了である。
