@@ -5,6 +5,7 @@
 - https://dev.classmethod.jp/articles/vpc-endpoints-for-ecs-2022/
 - https://zenn.dev/yoshinori_satoh/articles/ecs-fargate-vpc-endpoint
 - https://blog.serverworks.co.jp/2022/07/08/122037
+- https://chariosan.com/2022/03/29/ecs_fargate_vpc_endpoint_cost_bep/
 
 ## 実装
 
